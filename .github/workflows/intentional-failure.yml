@@ -1,0 +1,9 @@
+name: mcs-intentional-failure-synthetic
+on:
+  workflow_dispatch:
+jobs:
+  failing:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "intentional synthetic failure for MCS Actions signal"
+      - run: exit 1
